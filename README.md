@@ -32,4 +32,6 @@ An end-to-end Data Analytics project analyzing 5,000+ retail e-commerce orders t
 1. **Top Revenue Category:** Technology generated the highest total sales (~$2.52M) with a strong ~15.24% profit margin.
 2. **Regional Performance:** Profit distribution across regions highlights key high-margin territories for targeted marketing.
 3. **Monthly Trends:** Seasonal sales spikes indicate peak demand periods for inventory optimization.
-4.
+
+![E-Commerce Sales Dashboard](dashboard_preview.png.jpg)
+
