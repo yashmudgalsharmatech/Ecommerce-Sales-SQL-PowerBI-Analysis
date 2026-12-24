@@ -1,0 +1,22 @@
+Power BI Setup Steps (Simple Notes)
+
+1. Load the CSV:
+   - Run `python analysis_pipeline.py` first so `cleaned_ecommerce_sales.csv` is created.
+   - Open Power BI Desktop -> Get Data -> Text/CSV -> select `cleaned_ecommerce_sales.csv` -> Load.
+
+2. Add these 4 DAX Measures (Modeling -> New Measure):
+   - Total Sales = SUM(cleaned_ecommerce_sales[Sales])
+   - Total Profit = SUM(cleaned_ecommerce_sales[Profit])
+   - Orders = DISTINCTCOUNT(cleaned_ecommerce_sales[Order_ID])
+   - Margin % = DIVIDE([Total Profit], [Total Sales], 0)   (Format as %)
+
+3. Add Charts on One Page:
+   - Top: 4 Card visuals for Total Sales, Total Profit, Orders, and Margin %
+   - Middle Left: Line Chart (Order_Date Month vs Total Sales & Total Profit)
+   - Middle Right: Bar Chart (Sub_Category vs Total Sales)
+   - Bottom Left: Donut Chart (Region vs Total Profit)
+   - Bottom Right: 2 Slicers (Category and Region)
+
+4. Save & Screenshot:
+   - Save file as `Ecommerce_Sales_Dashboard.pbix` in this folder.
+   - Take a screenshot of the dashboard and save it as `dashboard_preview.png`.
